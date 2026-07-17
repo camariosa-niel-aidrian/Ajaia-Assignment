@@ -1,4 +1,4 @@
-// File: C:\Users\Asus\Downloads\ajaia-doc-editor-scaffold\ajaia-assignment\app\page.tsx
+// File: C:\Users\Asus\Downloads\Ajaia-Assignment\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
